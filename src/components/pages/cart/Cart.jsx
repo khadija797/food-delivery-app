@@ -1,6 +1,7 @@
 import React from 'react'
+import './Cart.css'
 
-const Header = () => {
+const Cart = () => {
   return (
     <div>
 
@@ -8,4 +9,4 @@ const Header = () => {
   )
 }
 
-export default Header
+export default Cart
